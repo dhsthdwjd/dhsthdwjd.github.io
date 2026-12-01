@@ -4482,3 +4482,18 @@ pubmatic.com, 168362, reseller, 5d62403b186f2ace
 sharethrough.com,5407,RESELLER,d53b998a7bd4ecd2
 ompventures.com,40364,RESELLER
 i-mobile.co.jp, 85386, DIRECT
+triplelift.com,14932,RESELLER,6c33edb13117fd86
+adipolo.com,441,RESELLER
+anzu.io,6a56003d46edfb5982250720,RESELLER,1c1b7acf4992136c
+axis-marketplace.com,448,RESELLER
+triplelift.com,14928-EB,RESELLER,6c33edb13117fd86
+antipodesdigital.com,ad0038,RESELLER
+adform.com,3447,RESELLER,9f5210a2f0999e32
+yahoo.com,100067,RESELLER
+improvedigital.com,1860,RESELLER
+driftpixel.ai,4451664665,RESELLER
+anzu.io,6b0c1f154ccbca1ee9632167,RESELLER,1c1b7acf4992136c
+triplelift.com,14928,RESELLER,6c33edb13117fd86
+betweendigital.com,47742,RESELLER
+mangomob.net,ozgarer34a,RESELLER
+seedtag.com,6ad123b6c0c49c0441747a88,RESELLER
