@@ -4497,3 +4497,10 @@ triplelift.com,14928,RESELLER,6c33edb13117fd86
 betweendigital.com,47742,RESELLER
 mangomob.net,ozgarer34a,RESELLER
 seedtag.com,6ad123b6c0c49c0441747a88,RESELLER
+qntv.io, 72910907, RESELLER
+pubx.ai, 135799867273079, RESELLER
+datacygnal.io, 15361540, RESELLER
+shinka.io, 1000065, RESELLER
+thegermanemedia.com, 1057, RESELLER
+triplelift.com, 14928, RESELLER, 6c33edb13117fd86
+triplelift.com, 14928-EB, RESELLER, 6c33edb13117fd86
