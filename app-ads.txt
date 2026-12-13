@@ -1,3 +1,6 @@
+liftoff.ai,68cce5be1f9402a230fcbdf1,DIRECT,c107d686becd2d77
+kargo.com,9186,RESELLER,98ccdd9948ed08da
+thunder-monetize.com,8888198173,RESELLER
 bidmachine.io,2031,DIRECT
 admanmedia.com,613,RESELLER
 smartadserver.com,3713,RESELLER
