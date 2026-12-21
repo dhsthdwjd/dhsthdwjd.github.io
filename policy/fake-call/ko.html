@@ -1,0 +1,59 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개인정보처리방침 - 페이크콜</title><style>
+:root{--bg:#ffffff;--fg:#222;--sub:#666;--line:#e5e5e5;--accent:#1a73e8}
+@media (prefers-color-scheme:dark){:root{--bg:#1e2a38;--fg:#eee;--sub:#aab;--line:#33445a;--accent:#8ab4f8}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:32px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+.meta{color:var(--sub);font-size:14px}.lang{float:right;font-size:14px}a{color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+ul{padding-left:20px}
+</style></head><body><main>
+<a class="lang" href="en.html">English</a>
+<h1>개인정보처리방침</h1>
+<p class="meta">Project J Lab · 시행일: 2026년 10월 19일</p>
+<p>이 방침은 Project J Lab(이하 "개발자")이 제공하는 페이크콜 앱(IVE Fake Call, Stray Kids Fake Call, aespa Fake Call, Wonyoung Fake Call 등, 이하 "앱")에 공통으로 적용됩니다. 앱은 회원가입이나 로그인 없이 사용하며, 이름·전화번호·이메일 같은 개인정보를 직접 요구하지 않습니다.</p>
+
+<h2>1. 처리하는 정보와 목적</h2>
+<table>
+<tr><th>정보</th><th>목적</th><th>보관</th></tr>
+<tr><td>AI 채팅 메시지 (사용자가 입력한 내용과 AI 답변)</td><td>AI 캐릭터 답변 생성</td><td>대화 기록은 기기에만 저장되며, 대화방 나가기나 앱 삭제 시 지워집니다. 답변 생성을 위해 최근 대화 일부가 Google(Gemini API)로 전송됩니다.</td></tr>
+<tr><td>AI 답변 신고 내용 (신고한 답변, 직전 사용자 메시지, 사유, 앱 버전, 무작위 설치 ID로 만든 식별값)</td><td>부적절한 AI 답변 검토 및 개선</td><td>Google Firebase(Firestore)에 저장되며, 검토 목적 달성 후 삭제합니다.</td></tr>
+<tr><td>채팅 프로필 사진 (사용자가 갤러리에서 고른 사진)</td><td>채팅 목록과 대화방 프로필 표시</td><td>기기에만 저장되며 전송하지 않습니다. 기본 사진으로 되돌리거나 앱을 삭제하면 지워집니다.</td></tr>
+<tr><td>카메라 영상</td><td>영상통화 화면의 내 모습 미리보기</td><td>화면에 표시만 하며 저장하거나 전송하지 않습니다.</td></tr>
+<tr><td>광고 ID, 기기 정보, IP 주소, 앱 이용 기록</td><td>광고 제공 및 측정, 부정 사용 방지</td><td>각 광고 사업자의 방침에 따릅니다.</td></tr>
+<tr><td>앱 무결성 확인 정보 (Google Play Integrity / Firebase App Check)</td><td>정품 앱에서 온 요청인지 확인해 서비스 오남용 방지</td><td>Google의 방침에 따릅니다.</td></tr>
+<tr><td>구독 구매 정보</td><td>광고 제거 구독 제공</td><td>결제는 Google Play가 처리하며, 개발자는 결제 수단 정보를 받지 않습니다.</td></tr>
+<tr><td>영상 다운로드 요청 정보 (IP 주소 등 접속 기록)</td><td>영상·썸네일 제공</td><td>콘텐츠 서버(Cloudflare)의 기본 로그 정책에 따릅니다.</td></tr>
+</table>
+
+<h2>2. 제3자 제공 및 처리 위탁</h2>
+<ul>
+<li><b>Google (Firebase AI Logic / Gemini API, Firestore, App Check, Play Integrity, Google Play 결제)</b>: AI 답변 생성, 신고 저장, 앱 무결성 확인, 결제 — <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></li>
+<li><b>AppLovin(MAX) 및 미디에이션 광고 네트워크</b>(InMobi, ironSource(Unity), Liftoff(Vungle), Meta Audience Network, Mintegral): 광고 제공 — <a href="https://www.applovin.com/privacy/">AppLovin 개인정보처리방침</a></li>
+<li><b>Cloudflare</b>: 영상·썸네일·목록 파일 제공 — <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보처리방침</a></li>
+</ul>
+<p>개발자는 위 목적 외에 정보를 판매하거나 다른 목적으로 제공하지 않습니다.</p>
+
+<h2>3. AI 채팅 안내</h2>
+<ul>
+<li>앱의 채팅 상대는 실제 인물이 아닌 AI 캐릭터이며, 답변은 AI가 자동으로 생성합니다. 부정확하거나 부적절한 내용이 포함될 수 있습니다.</li>
+<li>채팅에 이름, 연락처, 주소 등 민감한 개인정보를 입력하지 마세요.</li>
+<li>부적절한 답변은 대화방 메뉴의 "부적절한 답변 신고" 또는 말풍선을 길게 눌러 신고할 수 있습니다.</li>
+</ul>
+
+<h2>4. 광고 동의와 선택권</h2>
+<p>앱은 법령이 요구하는 지역에서 광고 개인정보 동의를 받습니다(Google UMP). 기기 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있으며, 광고 제거 구독 시 광고가 표시되지 않습니다.</p>
+
+<h2>5. 이용자의 권리</h2>
+<p>대화 기록은 대화방 나가기 또는 앱 삭제로 언제든 지울 수 있습니다. 신고 내용의 삭제나 개인정보 관련 문의는 아래 연락처로 요청하실 수 있습니다.</p>
+
+<h2>6. 아동</h2>
+<p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+
+<h2>7. 방침 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 게시하고 시행일을 갱신합니다.</p>
+
+<h2>8. 문의</h2>
+<p>Project J Lab · <a href="mailto:dhsthdwjd1@gmail.com">dhsthdwjd1@gmail.com</a></p>
+</main></body></html>
